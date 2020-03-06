@@ -1,5 +1,7 @@
 Welcome to the N1_MERN wiki!
 
+![image](https://user-images.githubusercontent.com/39694510/76109688-d82dd380-5f91-11ea-8f22-8dce06a1ca88.png)
+
 
 ![image](https://user-images.githubusercontent.com/39694510/76045689-b6413c00-5f12-11ea-85a0-fd871635f11d.png)
 
